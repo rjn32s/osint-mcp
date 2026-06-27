@@ -1,0 +1,55 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rjn32s/osint-mcp",
+  "title": "OSINT MCP",
+  "description": "26 free OSINT tools as MCP tools for AI agents — WHOIS, DNS, Shodan, Sherlock, subfinder, nmap, TruffleHog and more. One command installs everything.",
+  "repository": {
+    "url": "https://github.com/rjn32s/osint-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "osint-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SHODAN_KEY",
+          "description": "Optional: Shodan API key for host/port lookups. Free tier at https://account.shodan.io",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "VIRUSTOTAL_KEY",
+          "description": "Optional: VirusTotal API key for URL/IP/hash scanning. Free at https://virustotal.com",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "IPINFO_KEY",
+          "description": "Optional: ipinfo.io API key for IP geolocation. 50k req/month free.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "HIBP_KEY",
+          "description": "Optional: HaveIBeenPwned API key for email breach lookups.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "URLSCAN_KEY",
+          "description": "Optional: urlscan.io API key for URL scanning.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

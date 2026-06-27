@@ -333,3 +333,7 @@ To add a new OSINT tool, create a `BaseTool` subclass in `src/osint_mcp/tools/<c
 ## License
 
 MIT © 2026 Rajan Shukla
+
+---
+
+<!-- mcp-name: io.github.rjn32s/osint-mcp -->
