@@ -336,4 +336,4 @@ MIT © 2026 Rajan Shukla
 
 ---
 
-<!-- mcp-name: io.github.rjn32s/osint-mcp -->
+mcp-name: io.github.rjn32s/osint-mcp
