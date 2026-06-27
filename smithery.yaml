@@ -1,0 +1,34 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      shodan_key:
+        type: string
+        description: "Optional: Shodan API key for host/port lookups. Free tier at https://account.shodan.io"
+      virustotal_key:
+        type: string
+        description: "Optional: VirusTotal API key for URL/IP/hash scanning. Free tier at https://virustotal.com"
+      ipinfo_key:
+        type: string
+        description: "Optional: ipinfo.io API key for IP geolocation. 50k req/month free at https://ipinfo.io/signup"
+      hibp_key:
+        type: string
+        description: "Optional: HaveIBeenPwned API key for email breach lookups. Free at https://haveibeenpwned.com/API/Key"
+      urlscan_key:
+        type: string
+        description: "Optional: urlscan.io API key for URL scanning. Free at https://urlscan.io/user/signup"
+    required: []
+  commandFunction: |-
+    (config) => ({
+      command: 'uvx',
+      args: ['osint-mcp'],
+      env: {
+        SHODAN_KEY: config.shodan_key || '',
+        VIRUSTOTAL_KEY: config.virustotal_key || '',
+        IPINFO_KEY: config.ipinfo_key || '',
+        HIBP_KEY: config.hibp_key || '',
+        URLSCAN_KEY: config.urlscan_key || ''
+      }
+    })
+  exampleConfig: {}
